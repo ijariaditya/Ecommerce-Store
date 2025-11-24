@@ -1,0 +1,19 @@
+.page {
+  margin-top: 12px;
+}
+
+.order-card {
+  margin-bottom: 12px;
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+}
+
+.info {
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  color: #374151;
+}

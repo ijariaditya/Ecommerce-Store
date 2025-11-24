@@ -1,0 +1,86 @@
+/* ProductPage.css */
+
+/* Page container */
+.page.container {
+  padding-top: 20px;
+  padding-bottom: 40px;
+}
+
+/* Main card */
+.product-card-large {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 24px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 20px auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Title */
+.product-card-large h2 {
+  font-size: 28px;
+  margin-bottom: 6px;
+  color: #111827;
+  font-weight: 700;
+}
+
+/* Description */
+.muted {
+  color: #6b7280;
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+/* Meta info row */
+.product-meta {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  margin: 18px 0;
+}
+
+.price {
+  font-weight: 800;
+  font-size: 22px;
+  color: #111827;
+}
+
+.inventory {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+/* Actions row */
+.product-actions {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+/* Quantity input */
+.small-input {
+  width: 90px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+}
+
+/* YOU SAID KEEP THIS BUTTON — unchanged */
+.btn-add {
+  background-color: #4b7bec;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 18px;
+  cursor: pointer;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  transition: 0.2s ease;
+}
+
+.btn-add:hover {
+  background-color: #3867d6;
+}

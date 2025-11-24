@@ -1,0 +1,88 @@
+.header {
+  padding: 12px 22px;
+  background: #ffffff;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Home button */
+.home-btn {
+  padding: 8px 14px;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Cart button */
+.cart-btn {
+  position: relative;
+  padding: 8px 14px;
+  border: none;
+  background: #1e293b;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Superscript bubble */
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #ef4444;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}
+
+/* Auth buttons */
+.btn-login {
+  padding: 8px 14px;
+  background: #4b7bec;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn-signup {
+  padding: 8px 14px;
+  background: #20bf6b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.btn-logout {
+  padding: 8px 14px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+
+.orders-btn {
+  padding: 8px 14px;
+  background-color: #3b82f6; 
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(59, 130, 246, 0.4);
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.orders-btn:hover {
+  background-color: #2563eb;
+}

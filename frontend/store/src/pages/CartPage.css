@@ -1,0 +1,246 @@
+/* CartPage.css - modern, clean, matches ProductPage/Home */
+
+/* page container */
+.page {
+  margin-top: 20px;
+  padding-bottom: 40px;
+}
+
+/* list container */
+.cart-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* single cart item card */
+.cart-item {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 16px rgba(9, 30, 66, 0.02);
+}
+
+/* optional thumbnail area (if you add images later) */
+.cart-item .thumb {
+  width: 84px;
+  height: 84px;
+  background: #f8fafc;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 84px;
+  overflow: hidden;
+}
+
+/* item info (name + desc) */
+.cart-item-info {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.cart-item-info .name {
+  font-weight: 700;
+  color: #111827;
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.cart-item-info .desc {
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 8px;
+}
+
+/* right-side: price + actions */
+.cart-item-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-end;
+  flex: 0 0 160px;
+}
+
+/* price */
+.price {
+  color: #111827;
+  font-weight: 800;
+  font-size: 16px;
+}
+
+/* quantity and remove controls */
+.qty-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.qty-input {
+  width: 72px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+/* remove button (link-style) */
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px 8px;
+  border-radius: 6px;
+}
+
+.remove-btn:hover {
+  background: #fff5f5;
+}
+
+/* checkout box on the right or below (responsive) */
+.checkout-box {
+  margin-top: 18px;
+  padding: 18px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.03);
+}
+
+/* row within checkout box */
+.checkout-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  gap: 12px;
+}
+
+/* totals and buttons */
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  align-items: center;
+  gap: 12px;
+}
+
+.checkout-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  justify-content: flex-end;
+}
+
+/* primary checkout button */
+.btn-checkout {
+  padding: 10px 18px;
+  background: #10b981;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.btn-checkout:hover {
+  background: #0ea46f;
+}
+
+/* secondary button */
+.btn-secondary {
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* info box (empty cart etc) */
+.info {
+  padding: 12px;
+  background: #ffffff;
+  border: 1px solid #eeeeee;
+  border-radius: 8px;
+  color: #374151;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* small helpers */
+.small-muted {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+/* responsive layout */
+@media (max-width: 720px) {
+  .cart-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .cart-item-actions {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  .checkout-row {
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+  }
+  .checkout-actions {
+    justify-content: stretch;
+    flex-direction: column;
+  }
+}
+
+
+/* Update button -- positive, but distinct from checkout */
+.btn-update {
+  padding: 8px 14px;
+  background: #2563eb;         /* A blue: matches modern tailwind/modern themes */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background .15s;
+}
+.btn-update:hover {
+  background: #1e40af;         /* Slightly darker for hover */
+}
+
+/* Remove button - already well styled above, but add extra clarity */
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #ef4444;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background .15s;
+}
+.remove-btn:hover {
+  background: #fff5f5;
+  color: #b91c1c;              /* Darker red on hover */
+}
